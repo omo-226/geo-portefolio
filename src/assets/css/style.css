@@ -1,0 +1,298 @@
+:root {
+    color-scheme: light;
+    --bg: #f3f6f1;
+    --card: #fff;
+    --ink: #14302b;
+    --soft: #4c625d;
+    --line: #cbd8d0;
+    --hero: #12352f;
+    --on: #f3f6f1;
+    --a: #c8412b;
+    --b: #a86f05;
+    --c: #23708f;
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #0f1f1c;
+        --card: #172c28;
+        --ink: #e8f0ea;
+        --soft: #a9bdb6;
+        --line: #2e4842;
+        --hero: #1b453c;
+        --a: #ff8269;
+        --b: #f0b545;
+        --c: #6cc0e0;
+    }
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0f1f1c;
+    --card: #172c28;
+    --ink: #e8f0ea;
+    --soft: #a9bdb6;
+    --line: #2e4842;
+    --hero: #1b453c;
+    --a: #ff8269;
+    --b: #f0b545;
+    --c: #6cc0e0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: env(safe-area-inset-top, 0px);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font:
+        17px/1.6 "Bricolage Grotesque",
+        system-ui,
+        sans-serif;
+}
+
+.w {
+    max-width: 1040px;
+    margin: auto;
+    padding: 0 22px;
+}
+
+header {
+    background: var(--hero);
+    color: var(--on);
+    padding: 56px 0;
+}
+
+.h {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+h1 {
+    font-size: clamp(2.6rem, 7vw, 5rem);
+    line-height: 0.98;
+    margin: 0 0 18px;
+    font-weight: 800;
+}
+
+header p {
+    font-size: 1.15rem;
+    margin: 0 0 24px;
+}
+
+header svg {
+    width: 100%;
+    height: auto;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: var(--on);
+    border: 1.5px solid var(--on);
+    border-radius: 40px;
+    padding: 7px 16px;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background: var(--on);
+    color: var(--hero);
+}
+
+section {
+    padding: 64px 0 0;
+    --k: var(--a);
+}
+
+#p2 {
+    --k: var(--b);
+}
+
+#p3 {
+    --k: var(--c);
+}
+
+h2 {
+    font-size: clamp(1.6rem, 4vw, 2.5rem);
+    line-height: 1.1;
+    margin: 0 0 8px;
+    border-left: 10px solid var(--k);
+    padding-left: 16px;
+}
+
+.meta {
+    color: var(--soft);
+    margin: 0 0 24px;
+}
+
+h3 {
+    font-size: 1.05rem;
+    margin: 20px 0 6px;
+    color: var(--k);
+}
+
+.g {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+p {
+    margin: 0 0 10px;
+}
+
+ul,
+ol {
+    margin: 0;
+    padding-left: 20px;
+}
+
+li::marker {
+    color: var(--k);
+    font-weight: 800;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+}
+
+.tags li {
+    border: 1.5px solid var(--k, var(--ink));
+    border-radius: 6px;
+    padding: 3px 11px;
+    background: var(--card);
+    font-size: 0.93rem;
+}
+
+figure {
+    margin: 0 0 4px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 12px;
+}
+
+.ph {
+    aspect-ratio: 4/3;
+    border: 2px dashed var(--k);
+    border-radius: 8px;
+    display: grid;
+    place-content: center;
+    text-align: center;
+    padding: 16px;
+    color: var(--soft);
+}
+
+figcaption {
+    font-size: 0.9rem;
+    color: var(--soft);
+    padding-top: 8px;
+}
+
+.res {
+    margin-top: 24px;
+    background: var(--card);
+    border-top: 5px solid var(--k);
+    border-radius: 10px;
+    padding: 18px 22px;
+}
+
+.res h3 {
+    margin-top: 0;
+}
+
+code {
+    background: var(--bg);
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+footer {
+    margin-top: 72px;
+    background: var(--hero);
+    color: var(--on);
+    padding: 40px 0;
+}
+
+footer h2 {
+    border-color: var(--on);
+}
+
+footer li {
+    background: transparent;
+    border-color: var(--on);
+}
+
+@media (max-width: 720px) {
+
+    .h,
+    .g {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    * {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    nav {
+        display: none;
+    }
+
+    figure,
+    .res,
+    h2,
+    .meta {
+        break-inside: avoid;
+        break-after: avoid;
+    }
+
+    section {
+        padding-top: 28px;
+    }
+}
+
+/* toucher poerson */
+.contact li{
+    list-style: none;
+    color: #F0B545;
+    
+   
+}
+.contact a{
+    text-decoration: none;
+
+}
+.contact span{
+    color: white;
+}
+.contact{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}

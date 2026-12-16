@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>Portfolio SIG – Mahamadi Kabré</title>
+    <meta
+      name="claude:search"
+      content="Portfolio SIG de Mahamadi Kabré présentant trois travaux pratiques : analyse spatiale et zone tampon sous QGIS, cartographie thématique des provinces du Burkina Faso, et base de données spatiale PostGIS. Page illustrée aux couleurs cartographiques."
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap"
+    />
+    <link rel="stylesheet" href="src/assets/css/style.css">
+    <script src="https://kit.fontawesome.com/7356231030.js" crossorigin="anonymous"></script>
+
+  </head>
+  <body>
+    <header>
+      <div class="w h">
+        <div>
+          <h1>Mahamadi Kabré</h1>
+          <p>
+            Portfolio SIG : analyse spatiale, cartographie thématique et bases
+            de données géographiques.
+          </p>
+          <nav>
+            <a href="#p1">Travaux et adresses</a
+            ><a href="#p2">Migrations au Burkina</a><a href="#p3">PostGIS</a>
+          </nav>
+        </div>
+        <svg
+          viewBox="0 0 300 240"
+          role="img"
+          aria-label="Schéma illustratif d’une zone tampon autour d’une section de travaux"
+        >
+          <path
+            d="M45 175L130 110L255 65"
+            fill="none"
+            stroke="#e8b23c"
+            stroke-opacity=".28"
+            stroke-width="96"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+          <path
+            d="M45 175L130 110L255 65"
+            fill="none"
+            stroke="#ff7a5c"
+            stroke-width="8"
+            stroke-linecap="round"
+          />
+          <g fill="#f3f6f1">
+            <path
+              d="M70 125h22v17H70zM105 148h26v16h-26zM150 70h20v22h-20zM170 118h28v18h-28zM220 90h18v18h-18z"
+            />
+          </g>
+          <g fill="#f3f6f1" opacity=".35">
+            <path d="M20 40h28v22H20zM240 180h30v24h-30zM180 200h20v18h-20z" />
+          </g>
+          <text
+            x="150"
+            y="232"
+            fill="#f3f6f1"
+            font-size="12"
+            text-anchor="middle"
+          >
+            Zone tampon de 100 m (schéma)
+          </text>
+        </svg>
+      </div>
+    </header>
+    <main class="w">
+      <section id="p1">
+        <h2>Bâtiments et adresses concernés par des travaux</h2>
+        <p class="meta">
+          Projet 1. SIG et analyse spatiale, sous QGIS. Travaux pratiques
+          universitaires.
+        </p>
+        <div class="g">
+          <div>
+            <p>
+              Identifier et représenter les bâtiments et les adresses situés à
+              proximité d’une section concernée par des travaux.
+            </p>
+            <h3>Démarche</h3>
+            <ol>
+              <li>
+                Exploitation des données géographiques des bâtiments et des
+                adresses.
+              </li>
+              <li>Représentation de la section concernée par les travaux.</li>
+              <li>
+                Création d’une zone tampon de 100 mètres autour de la section.
+              </li>
+              <li>Sélection spatiale des adresses concernées.</li>
+              <li>Représentation des bâtiments et adresses identifiés.</li>
+              <li>Conception et mise en page de la carte finale.</li>
+            </ol>
+          </div>
+          <figure>
+            <div class="ph">
+                <img src="src/assets/img/Carte Adresse Point Toucher par les Travaux.jpg" alt="Emplacement de la carte" width="500">
+            </div>
+            <figcaption>
+              Carte des bâtiments et adresses concernés par les travaux.
+            </figcaption>
+          </figure>
+        </div>
+        <div class="res">
+          <h3>Résultat</h3>
+          <p>
+            Une carte qui montre la section des travaux, la zone tampon de 100
+            mètres, ainsi que les bâtiments et adresses identifiés comme
+            concernés.
+          </p>
+          <ul class="tags">
+            <li>QGIS</li>
+            <li>Données vectorielles</li>
+            <li>Sélection spatiale</li>
+            <li>Zones tampons</li>
+            <li>Cartographie de points et de surfaces</li>
+            <li>Mise en page</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="p2">
+        <h2>Dynamiques migratoires et poids démographique des provinces</h2>
+        <p class="meta">
+          Projet 2. Cartographie thématique et analyse démographique, sous QGIS.
+          Travaux pratiques universitaires.
+        </p>
+        <div class="g">
+          <figure>
+            <div class="ph">
+              <img src="src/assets/img/carte trame.jpg" alt="Emplacement de la carte" width="500">
+            </div>
+            <figcaption>
+              Carte des dynamiques migratoires et de l’importance démographique
+              des provinces au Burkina Faso. Source figurant sur la carte :
+              Salle Géomatique L3 2026 (Promo 2024-2025).
+            </figcaption>
+          </figure>
+          <div>
+            <p>
+              Représenter l’importance démographique des provinces du Burkina
+              Faso et les différences de taux de migration entrante.
+            </p>
+            <h3>Démarche</h3>
+            <ol>
+              <li>
+                Exploitation des données géographiques et statistiques des
+                provinces.
+              </li>
+              <li>Représentation des limites administratives provinciales.</li>
+              <li>
+                Cercles proportionnels pour le nombre de personnes par province.
+              </li>
+              <li>Classification des taux de migrants entrants.</li>
+              <li>Symbolisation colorée pour comparer les provinces.</li>
+              <li>Légende et mise en page cartographique.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="res">
+          <h3>Résultat</h3>
+          <p>
+            Une carte thématique nationale qui montre l’importance démographique
+            des provinces et la variation des taux de migration entrante.
+          </p>
+          <ul class="tags">
+            <li>QGIS</li>
+            <li>Cartographie thématique</li>
+            <li>Symboles proportionnels</li>
+            <li>Classification statistique</li>
+            <li>Phénomènes démographiques et migratoires</li>
+            <li>Mise en page</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="p3">
+        <h2>Structuration et spatialisation de données bancaires</h2>
+        <p class="meta">
+          Projet 3. Bases de données spatiales avec PostgreSQL, PostGIS et
+          pgAdmin 4. Travail pratique.
+        </p>
+        <div class="g">
+          <div>
+            <p>
+              Transformer une table attributaire sur des banques (noms,
+              adresses, quartiers, coordonnées) en données géographiques
+              exploitables.
+            </p>
+            <h3>Table <code>public.banques_non_spatiales</code></h3>
+            <ul>
+              <li><code>nom</code> : nom de la banque</li>
+              <li><code>address</code> : adresse</li>
+              <li><code>telephonique</code> : numéro de téléphone</li>
+              <li><code>type</code> : catégorie de l’établissement</li>
+              <li><code>quartier</code> : quartier</li>
+              <li>
+                <code>x</code>, <code>y</code> : coordonnées géographiques
+              </li>
+              <li><code>geom</code> : géométrie spatiale</li>
+            </ul>
+            <h3>Démarche</h3>
+            <ol>
+              <li>Exploration de la structure de la table dans pgAdmin 4.</li>
+              <li>Exploitation des colonnes de coordonnées X et Y.</li>
+              <li>Ajout de la colonne géométrique <code>geom</code>.</li>
+              <li>Création de géométries POINT à partir des coordonnées.</li>
+              <li>Vérification des géométries dans la base.</li>
+            </ol>
+          </div>
+          <figure>
+            <div class="ph">
+              <img src="src/assets/img/point non geo.png" alt="Emplacement de la capture" width="500">
+            </div>
+            <figcaption>
+              Structure de la table <code>banques_non_spatiales</code> dans
+              pgAdmin 4.
+            </figcaption>
+          </figure>
+        </div>
+        <div class="res">
+          <h3>Résultat</h3>
+          <p>
+            Une table enrichie d’une colonne géométrique, qui stocke la
+            localisation des établissements bancaires et prépare leur
+            exploitation dans des outils SIG.
+          </p>
+          <ul class="tags">
+            <li>Bases de données relationnelles</li>
+            <li>SQL</li>
+            <li>PostgreSQL et PostGIS</li>
+            <li>Structuration spatiale</li>
+            <li>Géoréférencement d’attributs par coordonnées</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="w">
+        <h2>Compétences mises en pratique</h2>
+        <ul class="tags">
+          <li>Traitement de données géographiques sous QGIS</li>
+          <li>Analyse spatiale et sélection géographique</li>
+          <li>Zones tampons</li>
+          <li>Cartographie thématique</li>
+          <li>Classification statistique</li>
+          <li>Symboles proportionnels</li>
+          <li>Mise en page cartographique</li>
+          <li>Bases de données spatiales PostGIS</li>
+        </ul>
+      </div>
+      <div class="w res">
+          <h2>Contact</h3>
+          <ul class="contact">
+            <li><i class="fa-solid fa-phone"></i> <span>+226 76458238 / 69714585</span> </li>
+            <li><i class="fa-solid fa-envelope"></i> <span>kmahamadi02@gmail.com</span></li>
+            <li><i class="fa-brands fa-github"></i> <a href=" https://github.com/omo-226"><span>github.com/omo-226</span></a></li>
+            
+          </ul>
+        </div>
+    </footer>
+    
+  </body>
+</html>
